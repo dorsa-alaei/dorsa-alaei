@@ -1,4 +1,4 @@
-# Hi 👋, I'm [Your Name]
+# Hi 👋, I'm Dorsa Alaei
 
 ### Software QA Engineer | Quality Assurance | Software Testing
 
@@ -13,8 +13,7 @@ I'm passionate about software quality, identifying bugs, improving user experien
 
 ## 📫 Connect with me
 
-- **Email:** [your-email@example.com]
-- **LinkedIn:** [Your LinkedIn Profile]
+- **Email:** alaeidorsa@gmail.com
 
 ---
 
@@ -36,8 +35,8 @@ I'm passionate about software quality, identifying bugs, improving user experien
 
 - Postman
 - Jira
-- TestRail
-- Cypress
+- BDD(Gherkin)
+- playwright
 - Selenium
 - Git & GitHub
 
